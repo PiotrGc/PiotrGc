@@ -1,11 +1,8 @@
-Hey ! 👋
+Bonjour, je suis Piotr, étudiant en 2e année de licence informatique à l'Efrei.
 
-Moi c'est Piotr, étudiant en info à Paris.
+J'aime comprendre ce qui se passe sous les outils que j'utilise, alors je les recode moi-même : un serveur HTTP sans `net/http`, un clone de Redis, un coffre de secrets en Rust. Je les fais ensuite tourner dans mon propre homelab, avec du monitoring, des alertes sur mon téléphone et des secrets chiffrés.
 
-En ce moment je recode des outils from scratch en Go, pour voir comment ils marchent vraiment :
-- [serveur-http](https://github.com/PiotrGc/serveur-http) : un serveur HTTP sans `net/http`, direct sur une socket TCP
-- [kv-go](https://github.com/PiotrGc/kv-go) : un clone de Redis qui parle avec le vrai `redis-cli`, avec l'expiration des clés et la sauvegarde sur disque
-- [homelab](https://github.com/PiotrGc/homelab) : mon homelab Docker sur Arch qui fait tourner les deux (Docker rootless, images construites par la CI, Caddy devant)
+**Go · Rust · Docker · Linux · Prometheus · Grafana · SQLite · GitHub Actions**
 
 ## Mes projets
 
