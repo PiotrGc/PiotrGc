@@ -1,4 +1,4 @@
-Bonjour, je suis Piotr, étudiant en 2e année de licence informatique à l'Efrei.
+Bonjour, je suis Piotr, étudiant en 2e année de licence informatique.
 
 J'aime comprendre ce qui se passe sous les outils que j'utilise, alors je les recode moi-même : un serveur HTTP sans `net/http`, un clone de Redis, un coffre de secrets en Rust. Je les fais ensuite tourner dans mon propre homelab, avec du monitoring, des alertes sur mon téléphone et des secrets chiffrés.
 
@@ -16,7 +16,7 @@ J'aime comprendre ce qui se passe sous les outils que j'utilise, alors je les re
 
 ## Ce que je cherche
 
-Je suis en 2e année de licence info à l'Efrei, et je cherche :
+Je cherche :
 - un **stage de 6 semaines en juin 2027** ;
 - une **alternance à partir de septembre 2027**.
 
