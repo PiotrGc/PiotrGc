@@ -24,4 +24,4 @@ En Île-de-France.
 
 Avant ça : le site de [ZagiArtRenov](https://github.com/PiotrGc/ZagiArtRenov), fait de A à Z pendant mon stage.
 
-Quand je code pas : la salle, les souls-like, les animes, le montage vidéo, et Fnatic 🧡
+Quand je code pas : la salle, les souls-like, les animes, le montage vidéo.
