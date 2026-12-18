@@ -13,6 +13,7 @@ J'aime comprendre ce qui se passe sous les outils que j'utilise, alors je les re
 | [homelab](https://github.com/PiotrGc/homelab) | Docker rootless, Caddy, Prometheus, Grafana, Tailscale, alertes ntfy sur mon téléphone | Docker |
 | [candidatures](https://github.com/PiotrGc/candidatures) | l'app que j'utilise pour suivre mes candidatures, style Liquid Glass | Go, SQLite |
 | [coffre](https://github.com/PiotrGc/coffre) | le coffre de secrets de mon homelab (Argon2id + XChaCha20-Poly1305) | Rust |
+| [vigie](https://github.com/PiotrGc/vigie) | le tableau de bord de mon homelab dans le terminal, en lecture seule (en cours) | Go, Bubble Tea |
 
 ## Ce que je cherche
 
