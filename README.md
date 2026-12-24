@@ -14,6 +14,7 @@ J'aime comprendre ce qui se passe sous les outils que j'utilise, alors je les re
 | [candidatures](https://github.com/PiotrGc/candidatures) | l'app que j'utilise pour suivre mes candidatures, style Liquid Glass | Go, SQLite |
 | [coffre](https://github.com/PiotrGc/coffre) | le coffre de secrets de mon homelab (Argon2id + XChaCha20-Poly1305) | Rust |
 | [vigie](https://github.com/PiotrGc/vigie) | le tableau de bord de mon homelab dans le terminal, en lecture seule | Go, Bubble Tea |
+| [sonde](https://github.com/PiotrGc/sonde) | un mini-SIEM : il lit les journaux de mon homelab, repère les attaques (règles Sigma, MITRE ATT&CK) et alerte mon téléphone | Go, Prometheus |
 
 ## Ce que je cherche
 
